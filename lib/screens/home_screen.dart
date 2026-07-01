@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../widgets/coquette_widgets.dart';
 import '../widgets/product_image.dart';
 import 'carrinho_screen.dart';
+import 'login.dart';
 import 'pedidos_screen.dart';
 import 'produto_detalhe_screen.dart';
 
@@ -84,8 +85,16 @@ class HomeScreen extends StatelessWidget {
     },
   ];
 
-  Future<void> sair() async {
+  Future<void> sair(BuildContext context) async {
     await FirebaseAuth.instance.signOut();
+
+    if (!context.mounted) return;
+
+    Navigator.pushAndRemoveUntil(
+      context,
+      MaterialPageRoute(builder: (context) => const LoginScreen()),
+      (route) => false,
+    );
   }
 
   static String imagemLocalProduto(String produtoId) {
@@ -202,7 +211,9 @@ class HomeScreen extends StatelessWidget {
         IconButton(
           icon: const Icon(Icons.logout),
           tooltip: 'Sair',
-          onPressed: sair,
+          onPressed: () {
+            sair(context);
+          },
         ),
       ],
       body: Padding(
