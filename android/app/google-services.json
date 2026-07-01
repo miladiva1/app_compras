@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251184990962",
+    "project_id": "app-compras-62428",
+    "storage_bucket": "app-compras-62428.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251184990962:android:e8bdff9db60d9828e29e6b",
+        "android_client_info": {
+          "package_name": "com.example.app_compras"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCEt6wVDP21XMOi4dAVO5Li6YVVCkgYC0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
