@@ -1,6 +1,8 @@
 # App Compras
 
-Aplicativo Flutter de compras com login, vitrine de produtos, carrinho, pedidos e pagamento simulado.
+MVP/prototipo de um aplicativo Flutter de compras com login, vitrine de produtos, carrinho, pedidos e pagamento simulado.
+
+Este projeto foi criado para demonstracao e estudo. Ele nao e uma loja real: os pedidos sao salvos no Firestore e o pagamento e apenas simulado, sem cobranca real, sem processamento de cartao e sem integracao com gateway de pagamento.
 
 ## Funcionalidades
 
@@ -67,3 +69,5 @@ flutter test
 ## Observacao sobre pagamento
 
 O pagamento atual e simulado. Ao confirmar Pix ou cartao, o pedido e marcado como aprovado no Firestore, mas nenhuma cobranca real e feita.
+
+Os dados de cartao digitados servem apenas para validar o formulario e demonstrar o fluxo de checkout. O app nao deve ser usado em producao sem integrar uma solucao real e segura de pagamento.
